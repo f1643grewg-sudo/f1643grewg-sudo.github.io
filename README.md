@@ -9,3 +9,8 @@ Site officiel du jeu **Meca Gaming** (GitHub Pages).
 ## Quand tu as ton compte AdMob
 Dans `app-ads.txt`, remplace `pub-0000000000000000` par ton ID éditeur
 (AdMob > Paramètres > Infos sur le compte), puis enlève le `#` au début de la ligne.
+
+## Connexion Google
+Le jeu propose une connexion facultative avec Google Play Jeux (nom de joueur et identifiant de joueur seulement).
+Elle est décrite dans la section 5 des deux politiques, et `#delete-data` / `#supprimer-donnees` explique comment supprimer ses données
+(lien utile pour la section « Sécurité des données » de Play Console).
