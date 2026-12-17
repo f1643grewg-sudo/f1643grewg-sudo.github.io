@@ -1,6 +1,6 @@
 # f1643grewg-sudo.github.io
 
-Site officiel du jeu **Meca Gaming** (GitHub Pages).
+Site officiel du jeu **Jake the Mecanique** (GitHub Pages).
 
 - `index.html` / `fr.html` : présentation du jeu (anglais / français)
 - `privacy.html` / `confidentialite.html` : politique de confidentialité (anglais / français)
